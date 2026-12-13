@@ -6,12 +6,17 @@ Docker file used for the [`godot-game-template`][ggt] continuos integration.
 
 [ggt]: https://github.com/crystal-bit/godot-game-template
 
+## Tailored for 64bit desktop builds
+
 The dockerfile is a fork of https://github.com/aBARICHELLO/godot-ci but
-stripped of Android, JDK and other stuff that I don't use in the
+stripped of Android, JDK, 32bit export templates and other stuff that I don't use in the
 `godot-game-template`.
 
-## Maintainance commands
+This optimization reduces the image size from 2.4GB -> 967MB, **~60% less**.
 
+<img width="500" src="./.assets/image_size_comparison.png" />
+
+## Maintainance commands
 
 ### Build the image locally
 
